@@ -1,0 +1,15 @@
+/workspaces/-Midterm-Project/bin/Debug/net10.0/-Midterm-Project
+/workspaces/-Midterm-Project/bin/Debug/net10.0/-Midterm-Project.deps.json
+/workspaces/-Midterm-Project/bin/Debug/net10.0/-Midterm-Project.runtimeconfig.json
+/workspaces/-Midterm-Project/bin/Debug/net10.0/-Midterm-Project.dll
+/workspaces/-Midterm-Project/bin/Debug/net10.0/-Midterm-Project.pdb
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.AssemblyInfoInputs.cache
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.AssemblyInfo.cs
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.csproj.CoreCompileInputs.cache
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.sourcelink.json
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.dll
+/workspaces/-Midterm-Project/obj/Debug/net10.0/refint/-Midterm-Project.dll
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.pdb
+/workspaces/-Midterm-Project/obj/Debug/net10.0/-Midterm-Project.genruntimeconfig.cache
+/workspaces/-Midterm-Project/obj/Debug/net10.0/ref/-Midterm-Project.dll
